@@ -134,7 +134,7 @@ BetaNYC uses AI tools openly and with human accountability. This resource — a 
 
 Fittingly for a repo about grounding: the portal directory points to **real, official** NYC and NYS open data sources, so anyone following these guides connects their agent to the actual public record — not a language model's memory of it.
 
-Questions about our approach: hello@beta.nyc.
+Questions about our approach: lab@beta.nyc.
 
 ## Licensing
 

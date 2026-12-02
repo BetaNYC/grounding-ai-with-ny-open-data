@@ -3,7 +3,7 @@ layout: default
 title: About
 description: Why this site exists, which guide answers which question, who built it, how we use AI, and how to reuse, correct, or support it.
 page_class: about-page
-updated: 2026-11-10
+updated: 2026-12-02
 ---
 
 # About Grounding AI with NY Open Data
@@ -107,7 +107,7 @@ open data sources. Anyone following these guides connects their agent to the act
 not a language model's memory of it.
 
 Read [BetaNYC's AI policy](https://www.beta.nyc/about/ai-policy/). Questions about our approach:
-[hello@beta.nyc](mailto:hello@beta.nyc).
+[lab@beta.nyc](mailto:lab@beta.nyc).
 
 ## Licensing {#licensing}
 
